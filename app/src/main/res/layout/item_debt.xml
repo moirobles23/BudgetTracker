@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardDebtRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="?attr/colorSurfaceVariant"
+    app:cardBackgroundColor="?attr/colorSurface"
+    android:clickable="true"
+    android:focusable="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvDebtCategory"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            tools:text="Credit Card"
+            android:textStyle="bold"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="18sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/tvDebtTotal"/>
+
+        <TextView
+            android:id="@+id/tvDebtTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="₱12,450.00"
+            android:textColor="?attr/colorError"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <!-- Metadata -->
+        <TextView
+            android:id="@+id/tvDebtTerms"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Term: 6 months"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="12sp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvDebtCategory"/>
+
+        <TextView
+            android:id="@+id/tvDebtDueDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Every 15th"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvDebtTerms"/>
+
+        <TextView
+            android:id="@+id/tvDebtMonthly"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="₱1,200/mo"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvDebtTotal"
+            app:layout_constraintBottom_toBottomOf="@+id/tvDebtDueDate"/>
+
+        <!-- Progress Section -->
+        <TextView
+            android:id="@+id/tvDebtProgressLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="₱4,500.00 / ₱12,450.00 Paid"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="11sp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvDebtDueDate"/>
+
+        <TextView
+            android:id="@+id/tvDebtMonthRatio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="3 / 12 Months"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="11sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvDebtProgressLabel"/>
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressDebt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:trackThickness="8dp"
+            app:trackCornerRadius="4dp"
+            app:indicatorColor="?attr/colorError"
+            app:trackColor="?attr/colorSurfaceVariant"
+            android:progress="25"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvDebtProgressLabel"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

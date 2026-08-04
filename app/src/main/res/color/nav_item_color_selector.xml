@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active Green from design -->
+    <item android:color="#1B7D41" android:state_checked="true" />
+    <!-- Inactive Gray -->
+    <item android:color="#6C757D" />
+</selector>

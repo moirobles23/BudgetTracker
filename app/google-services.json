@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "426523920305",
+    "project_id": "perako-b51c5",
+    "storage_bucket": "perako-b51c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426523920305:android:4bcd3a52096843ab0c1f90",
+        "android_client_info": {
+          "package_name": "com.example.budgettracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWxtYtewOP2ECgVeV_Pn3WM2dKxw1YkhE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PeraKo</string>
+    <!-- Replace this with your Web Client ID from Firebase Console -->
+    <string name="default_web_client_id">426523920305-tnn16s1itdi23sgo3677adm48omm89g1.apps.googleusercontent.com</string>
+
+    <!-- Theme Strings -->
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+</resources>
